@@ -7,7 +7,7 @@ ClojureScript is a dynamic language that compiles to JavaScript.
 > Hold on, before I go any further, is this legit?
 
 
-## Clojure, a single premise:
+## The Clojure success:
 
 The Clojure language introduced simple and practical principles to make it an
 industry success on the JVM.  ClojureScript continues this legacy by
